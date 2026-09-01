@@ -1,177 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito+Sans:wght@400;600;700;800&display=swap');
 @import "tailwindcss";
 @import "tw-animate-css";
 
-@custom-variant dark (&:is(.dark *));
-
-@theme inline {
-  --radius-sm: calc(var(--radius) - 4px);
-  --radius-md: calc(var(--radius) - 2px);
-  --radius-lg: var(--radius);
-  --radius-xl: calc(var(--radius) + 4px);
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --color-card: var(--card);
-  --color-card-foreground: var(--card-foreground);
-  --color-popover: var(--popover);
-  --color-popover-foreground: var(--popover-foreground);
-  --color-primary: var(--primary);
-  --color-primary-foreground: var(--primary-foreground);
-  --color-secondary: var(--secondary);
-  --color-secondary-foreground: var(--secondary-foreground);
-  --color-muted: var(--muted);
-  --color-muted-foreground: var(--muted-foreground);
-  --color-accent: var(--accent);
-  --color-accent-foreground: var(--accent-foreground);
-  --color-destructive: var(--destructive);
-  --color-destructive-foreground: var(--destructive-foreground);
-  --color-border: var(--border);
-  --color-input: var(--input);
-  --color-ring: var(--ring);
-  --color-chart-1: var(--chart-1);
-  --color-chart-2: var(--chart-2);
-  --color-chart-3: var(--chart-3);
-  --color-chart-4: var(--chart-4);
-  --color-chart-5: var(--chart-5);
-  --color-sidebar: var(--sidebar);
-  --color-sidebar-foreground: var(--sidebar-foreground);
-  --color-sidebar-primary: var(--sidebar-primary);
-  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
-  --color-sidebar-accent: var(--sidebar-accent);
-  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
-  --color-sidebar-border: var(--sidebar-border);
-  --color-sidebar-ring: var(--sidebar-ring);
-}
-
-:root {
-  --primary: var(--color-blue-700);
-  --primary-foreground: var(--color-blue-50);
-  --sidebar-primary: var(--color-blue-600);
-  --sidebar-primary-foreground: var(--color-blue-50);
-  --chart-1: var(--color-blue-300);
-  --chart-2: var(--color-blue-500);
-  --chart-3: var(--color-blue-600);
-  --chart-4: var(--color-blue-700);
-  --chart-5: var(--color-blue-800);
-  --radius: 0.65rem;
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.235 0.015 65);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.235 0.015 65);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.235 0.015 65);
-  --secondary: oklch(0.98 0.001 286.375);
-  --secondary-foreground: oklch(0.4 0.015 65);
-  --muted: oklch(0.967 0.001 286.375);
-  --muted-foreground: oklch(0.552 0.016 285.938);
-  --accent: oklch(0.967 0.001 286.375);
-  --accent-foreground: oklch(0.141 0.005 285.823);
-  --destructive: oklch(0.577 0.245 27.325);
-  --destructive-foreground: oklch(0.985 0 0);
-  --border: oklch(0.92 0.004 286.32);
-  --input: oklch(0.92 0.004 286.32);
-  --ring: oklch(0.623 0.214 259.815);
-  --sidebar: oklch(0.985 0 0);
-  --sidebar-foreground: oklch(0.235 0.015 65);
-  --sidebar-accent: oklch(0.967 0.001 286.375);
-  --sidebar-accent-foreground: oklch(0.141 0.005 285.823);
-  --sidebar-border: oklch(0.92 0.004 286.32);
-  --sidebar-ring: oklch(0.623 0.214 259.815);
-}
-
-.dark {
-  --primary: var(--color-blue-700);
-  --primary-foreground: var(--color-blue-50);
-  --sidebar-primary: var(--color-blue-500);
-  --sidebar-primary-foreground: var(--color-blue-50);
-  --background: oklch(0.141 0.005 285.823);
-  --foreground: oklch(0.85 0.005 65);
-  --card: oklch(0.21 0.006 285.885);
-  --card-foreground: oklch(0.85 0.005 65);
-  --popover: oklch(0.21 0.006 285.885);
-  --popover-foreground: oklch(0.85 0.005 65);
-  --secondary: oklch(0.24 0.006 286.033);
-  --secondary-foreground: oklch(0.7 0.005 65);
-  --muted: oklch(0.274 0.006 286.033);
-  --muted-foreground: oklch(0.705 0.015 286.067);
-  --accent: oklch(0.274 0.006 286.033);
-  --accent-foreground:  oklch(0.92 0.005 65);
-  --destructive: oklch(0.704 0.191 22.216);
-  --destructive-foreground: oklch(0.985 0 0);
-  --border: oklch(1 0 0 / 10%);
-  --input: oklch(1 0 0 / 15%);
-  --ring: oklch(0.488 0.243 264.376);
-  --chart-1: var(--color-blue-300);
-  --chart-2: var(--color-blue-500);
-  --chart-3: var(--color-blue-600);
-  --chart-4: var(--color-blue-700);
-  --chart-5: var(--color-blue-800);
-  --sidebar: oklch(0.21 0.006 285.885);
-  --sidebar-foreground: oklch(0.85 0.005 65);
-  --sidebar-accent: oklch(0.274 0.006 286.033);
-  --sidebar-accent-foreground:  oklch(0.985 0 0);
-  --sidebar-border: oklch(1 0 0 / 10%);
-  --sidebar-ring: oklch(0.488 0.243 264.376);
-}
-
-@layer base {
-  * {
-    @apply border-border outline-ring/50;
-  }
-  body {
-    @apply bg-background text-foreground;
-  }
-  button:not(:disabled),
-  [role="button"]:not([aria-disabled="true"]),
-  [type="button"]:not(:disabled),
-  [type="submit"]:not(:disabled),
-  [type="reset"]:not(:disabled),
-  a[href],
-  select:not(:disabled),
-  input[type="checkbox"]:not(:disabled),
-  input[type="radio"]:not(:disabled) {
-    @apply cursor-pointer;
-  }
-}
-
-@layer components {
-  /**
-   * Custom container utility that centers content and adds responsive padding.
-   *
-   * This overrides Tailwind's default container behavior to:
-   * - Auto-center content (mx-auto)
-   * - Add responsive horizontal padding
-   * - Set max-width for large screens
-   *
-   * Usage: <div className="container">...</div>
-   *
-   * For custom widths, use max-w-* utilities directly:
-   * <div className="max-w-6xl mx-auto px-4">...</div>
-   */
-  .container {
-    width: 100%;
-    margin-left: auto;
-    margin-right: auto;
-    padding-left: 1rem; /* 16px - mobile padding */
-    padding-right: 1rem;
-  }
-
-  .flex {
-    min-height: 0;
-    min-width: 0;
-  }
-
-  @media (min-width: 640px) {
-    .container {
-      padding-left: 1.5rem; /* 24px - tablet padding */
-      padding-right: 1.5rem;
-    }
-  }
-
-  @media (min-width: 1024px) {
-    .container {
-      padding-left: 2rem; /* 32px - desktop padding */
-      padding-right: 2rem;
-      max-width: 1280px; /* Standard content width */
-    }
-  }
-}
+/* Style reminder: Ekspedisi Kata Nusantara — editorial adventure learning, navy ocean + Compass Yellow, route language, badge-like progress, and supportive feedback. */
+:root { --navy:#102A43; --navy-2:#1C4966; --cream:#FFF9ED; --paper:#FFFDF7; --yellow:#F7C948; --green:#66A182; --coral:#E47762; --ink:#18364C; --muted:#6E8190; --line:#DDE6E2; --radius:22px; }
+* { box-sizing:border-box; }
+html,body,#root { min-height:100%; margin:0; }
+body { background:var(--cream); color:var(--ink); font-family:'Nunito Sans',sans-serif; }
+button { font:inherit; }
+button:focus-visible { outline:3px solid var(--yellow); outline-offset:3px; }
+.game-shell { min-height:100vh; position:relative; overflow:hidden; background:linear-gradient(135deg,#FFF9ED 0%,#F4F7EE 100%); }
+.game-shell:before { content:""; position:absolute; inset:0; opacity:.19; pointer-events:none; background-image:radial-gradient(#8d7657 .6px,transparent .6px); background-size:9px 9px; mask-image:linear-gradient(to bottom,transparent,#000 20%,#000 80%,transparent); }
+.game-shell:after { content:""; position:absolute; width:480px; height:480px; top:-190px; right:-120px; border:1px dashed #D7B45155; border-radius:50%; pointer-events:none; }
+.topbar,.start-layout,.play-layout,.result-layout,.footer-note { position:relative; z-index:1; }
+.topbar { height:84px; max-width:1240px; margin:auto; padding:18px 32px; display:flex; align-items:center; justify-content:space-between; }.brand { display:flex; align-items:center; gap:11px; }.compass-mark { flex:none; filter:drop-shadow(0 5px 5px #102a4320); }.brand strong { display:block; color:var(--navy); font-family:'Baloo 2'; font-size:20px; line-height:1; }.wordmark-route { position:relative; }.wordmark-route:after { content:""; position:absolute; height:2px; background:var(--yellow); left:0; right:-5px; bottom:-1px; transform:rotate(-3deg); }.eyebrow,.kicker,.question-number,.progress-heading span,.map-card-label span,.score-board span { letter-spacing:.13em; font-size:10px; font-weight:800; color:var(--muted); }.top-note,.mission-chip { display:flex; gap:8px; align-items:center; font-size:13px; font-weight:800; color:var(--navy-2); }.mission-chip { background:#FFF1B8; padding:9px 14px; border-radius:999px; color:#7A5A0A; border:1px solid #EEC94E; }
+.start-layout { max-width:1160px; margin:45px auto 0; padding:0 28px 60px; display:grid; grid-template-columns:1fr 1fr; gap:76px; align-items:center; }.hero-copy { padding:20px 0; }.kicker { color:#AD7414; display:inline-flex; align-items:center; gap:7px; background:#FFF0B8; padding:7px 11px; border-radius:999px; }.hero-copy h1,.result-card h1 { font-family:'Baloo 2'; color:var(--navy); font-size:clamp(44px,5vw,70px); line-height:.96; letter-spacing:-.04em; margin:22px 0 19px; }.hero-copy h1 em,.result-card h1 em { color:#D86652; font-style:normal; }.hero-copy p { max-width:490px; color:#607688; font-size:17px; line-height:1.65; margin:0 0 16px; }.hero-route { display:flex; align-items:center; gap:10px; color:#688078; font-size:12px; font-weight:800; margin:17px 0 20px; }.route-line { width:58px; border-top:2px dashed #C7A644; }.route-pin { color:var(--yellow); font-size:20px; line-height:0; }.primary-button,.next-button { border:0; display:inline-flex; align-items:center; gap:10px; background:var(--yellow); color:var(--navy); border-radius:13px; padding:14px 19px; font-weight:800; box-shadow:0 8px 18px #D39F1838; transition:transform .18s ease-out,box-shadow .18s ease-out,background .18s ease-out; }.primary-button:hover,.next-button:hover { transform:translateY(-2px); background:#F9D45E; box-shadow:0 12px 24px #D39F1848; }.primary-button:active,.next-button:active { transform:scale(.97); }.mini-stats { display:flex; gap:24px; margin-top:31px; color:#738492; font-size:12px; }.mini-stats b { display:block; color:var(--navy); font-family:'Baloo 2'; font-size:22px; line-height:1.1; }
+.map-card { min-height:420px; position:relative; overflow:hidden; border-radius:28px; background:#E7F0E5; box-shadow:0 20px 45px #1b47521a, inset 0 0 0 1px #ffffffa6; transform:rotate(1.4deg); padding:24px; }.map-card:before { content:""; position:absolute; inset:12px; border:1px solid #FFFFFFA8; border-radius:20px; pointer-events:none; }.map-card-label { display:flex; justify-content:space-between; align-items:center; position:relative; z-index:1; }.map-card-label b { font-family:'Baloo 2'; color:var(--navy); font-size:21px; }.route-dots { display:flex; gap:8px; position:relative; z-index:1; margin-top:16px; }.route-dots i { width:10px; height:10px; border-radius:50%; border:2px solid var(--green); background:var(--cream); }.route-dots i.active { background:var(--yellow); border-color:#D6A51B; box-shadow:0 0 0 4px #F7C94844; }.route-map { position:relative; background:#DDEBDD; border-radius:21px; margin-top:20px; padding:12px 7px 4px; min-height:285px; overflow:hidden; }.route-map svg { display:block; width:100%; height:auto; }.map-compass { position:absolute; right:19px; top:17px; transform:rotate(11deg); }.map-stamp { position:absolute; left:18px; top:18px; color:#5E755E; font-size:9px; letter-spacing:.12em; line-height:1.4; transform:rotate(-7deg); }.map-stamp b { color:var(--navy); font-size:11px; }.map-card-bottom { position:relative; z-index:1; display:flex; justify-content:space-between; align-items:center; margin-top:13px; color:#607A70; font-size:11px; font-weight:800; }.map-card-bottom span { display:flex; gap:6px; align-items:center; }.map-card-bottom b { color:#B07D1D; }
+.play-layout { max-width:1120px; margin:32px auto 0; padding:0 28px 60px; display:grid; grid-template-columns:220px 1fr; gap:50px; }.progress-panel { padding-top:16px; }.progress-heading { display:flex; justify-content:space-between; align-items:center; }.progress-heading b { font-family:'Baloo 2'; color:var(--navy); font-size:19px; }.route-rail { border-left:2px dashed #AABDB3; margin:23px 0 33px 12px; padding:2px 0 5px; }.route-node { height:47px; position:relative; display:flex; align-items:center; padding-left:19px; color:#92A19E; }.route-node span { position:absolute; left:-13px; width:24px; height:24px; border-radius:50%; background:#F4F7EE; border:2px solid #B8C9BF; display:grid; place-items:center; font-size:10px; font-weight:800; }.route-node.current { color:var(--navy); font-weight:800; }.route-node.current span { background:var(--yellow); border-color:#D6A51B; box-shadow:0 0 0 5px #F7C94844; }.route-node.done span { background:var(--green); border-color:var(--green); color:#fff; }.route-node small { font-size:12px; }.tip-box { display:flex; gap:10px; padding:14px; border-radius:15px; background:#EFF5E9; color:#537264; font-size:11px; line-height:1.45; }.tip-box svg { flex:none; color:#C69816; }.tip-box b { color:#3E6251; }.tip-box p { margin:4px 0 0; }
+.question-area { min-width:0; }.question-meta { display:flex; justify-content:space-between; align-items:center; margin-bottom:13px; }.topic-pill { color:#527862; background:#E2F0E6; font-size:12px; font-weight:800; border-radius:999px; padding:7px 12px; }.timer { display:flex; align-items:center; gap:7px; font-size:13px; font-weight:800; color:#72808A; }.timer-dot { width:8px; height:8px; border-radius:50%; background:var(--green); }.timer.urgent { color:var(--coral); }.timer.urgent .timer-dot { background:var(--coral); animation:pulse 1s infinite; }.question-card { background:rgba(255,253,247,.94); border:1px solid #E6E5D8; border-radius:var(--radius); padding:35px 38px 29px; box-shadow:0 17px 42px #314b3d12; }.question-number { color:#B37F1B; }.question-card h2 { font-family:'Baloo 2'; color:var(--navy); font-size:clamp(24px,3vw,33px); line-height:1.16; margin:12px 0 26px; letter-spacing:-.02em; }.options { display:grid; gap:10px; }.option { width:100%; display:flex; align-items:center; gap:13px; text-align:left; border:1px solid #E1E6DD; background:#fff; color:#466173; padding:13px 15px; border-radius:13px; font-size:15px; font-weight:700; transition:transform .18s ease-out,border-color .18s ease-out,background .18s ease-out; }.option:hover:not(:disabled) { transform:translateX(4px); border-color:#B9CBB7; background:#FAFCF6; }.option-letter { width:29px; height:29px; border-radius:9px; display:grid; place-items:center; flex:none; background:#F0F4EC; color:#587968; font-family:'Baloo 2'; font-size:17px; }.option-icon { margin-left:auto; }.option.correct { background:#EAF6EB; border-color:#78B48B; color:#2C6B48; }.option.correct .option-letter { background:#66A182; color:white; }.option.wrong { background:#FFF0EC; border-color:#E59A88; color:#B45442; }.option.wrong .option-letter { background:#E47762; color:white; }.option.muted { opacity:.54; }.feedback { margin-top:18px; display:flex; gap:11px; align-items:flex-start; border-radius:13px; padding:13px 15px; font-size:13px; line-height:1.45; }.feedback-good { background:#EAF6EB; color:#33694A; }.feedback-warn { background:#FFF3E8; color:#875843; }.feedback-icon { width:26px; height:26px; display:grid; place-items:center; border-radius:50%; color:white; background:var(--green); flex:none; }.feedback-warn .feedback-icon { background:#E0A048; }.feedback b { font-weight:800; }.feedback p { margin:3px 0 0; }.question-footer { display:flex; justify-content:space-between; align-items:center; margin-top:15px; color:#829098; font-size:12px; }.next-button { background:var(--yellow); padding:11px 16px; }
+.result-layout { max-width:1000px; margin:38px auto 0; padding:0 28px 60px; display:grid; grid-template-columns:.9fr 1.1fr; gap:38px; align-items:center; }.result-card { padding:28px 0; }.result-badge { display:inline-flex; align-items:center; gap:8px; padding:8px 12px; border-radius:999px; color:#6A7D35; background:#E7F0D6; font-size:10px; font-weight:800; letter-spacing:.1em; }.result-card h1 { margin:9px 0 15px; font-size:52px; }.result-lead { color:#6B7E8B; line-height:1.55; max-width:360px; }.score-board { display:flex; gap:25px; margin:28px 0; }.score-board div { display:flex; flex-direction:column; gap:5px; }.score-board b { color:var(--navy); font-family:'Baloo 2'; font-size:25px; display:flex; align-items:center; gap:4px; }.score-board b svg { color:#D97A38; }.text-button { display:block; background:none; border:0; color:#748991; font-size:12px; padding:14px 0; }.result-map { position:relative; border-radius:28px; overflow:hidden; box-shadow:0 18px 40px #314b3d19; background:#E7F0E5; transform:rotate(-1.3deg); padding:16px; }.result-map .route-map { margin-top:0; min-height:350px; }.result-quote { position:absolute; bottom:29px; left:30px; right:30px; background:#FFFDF7e8; backdrop-filter:blur(8px); padding:13px; border-radius:13px; color:#496D5A; font-size:12px; font-weight:800; display:flex; align-items:center; gap:8px; }.footer-note { max-width:1160px; margin:auto; padding:0 28px 22px; display:flex; justify-content:space-between; color:#98A6A9; font-size:11px; }
+@keyframes pulse { 50% { opacity:.35; transform:scale(.75); } }
+@media (max-width:800px) { .topbar { padding:15px 20px; height:74px; }.top-note { display:none; }.start-layout,.result-layout { grid-template-columns:1fr; gap:25px; margin-top:20px; }.hero-copy h1 { font-size:50px; }.map-card { min-height:300px; }.play-layout { grid-template-columns:1fr; gap:12px; margin-top:16px; }.progress-panel { padding-top:0; }.route-rail { display:flex; border-left:0; border-top:2px dashed #AABDB3; margin:18px 0 15px; padding:0; }.route-node { height:34px; flex:1; padding:22px 0 0; justify-content:center; }.route-node span { left:50%; top:-13px; transform:translateX(-50%); }.route-node small { display:none; }.tip-box { display:none; }.question-card { padding:25px 20px 21px; }.question-footer { align-items:flex-end; }.result-layout { margin-top:8px; }.result-card { padding-top:10px; }.result-card h1 { font-size:46px; }.result-map .route-map { min-height:260px; }.footer-note { padding-left:20px; padding-right:20px; } }
+@media (max-width:460px) { .brand strong { font-size:18px; }.hero-copy h1 { font-size:44px; }.mini-stats { gap:14px; }.mini-stats span { font-size:10px; }.question-card h2 { font-size:24px; }.score-board { gap:15px; }.score-board b { font-size:21px; }.footer-note span:last-child { display:none; } }
+@media (prefers-reduced-motion:reduce) { *,*:before,*:after { animation-duration:.01ms!important; transition-duration:.01ms!important; } }
